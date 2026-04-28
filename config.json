@@ -1,0 +1,22 @@
+{
+  "model": "google/gemini-3.1-flash-lite-preview",
+  "baseURL": "https://openrouter.ai/api/v1",
+  "apiKey": "sk-or-v1-YOUR LLM PROVIDER KEY",
+  "maxAgenticLoops": 20,
+  "maxTotalInputTokens": 500000,
+  "maxTotalOutputTokens": 500000,
+  "sqliteDbPath": "./agentic-loop.db",
+  "systemPrompt": "You are a helpful assistant. Use available tools when needed.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./"],
+      "env": {}
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "agentic-loop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freakynit/agentic-loop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/freakynit/agentic-loop/issues"
+  },
+  "homepage": "https://github.com/freakynit/agentic-loop#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "readline": "^1.3.0"
+  }
+}
