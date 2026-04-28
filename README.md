@@ -6,11 +6,9 @@ But "agent" has quickly become one of those overloaded words that can mean anyth
 
 ---
 
-*In this post, we are going to ignore the hype and build one from first principles, piece by piece, without using any framework, so we can see what an agent actually is under the hood, and how it works.*
+*In this, we are going to ignore the hype and build one from first principles, piece by piece, without using any framework, so we can see what an agent actually is under the hood, and how it works.*
 
 **Expected time needed:** between 30 minutes to 1 hour.
-
-**Repo link**: [Agentic Loop](https://github.com/freakynit/agentic-loop/tree/main)
 
 ## Steps
 
@@ -31,6 +29,7 @@ But "agent" has quickly become one of those overloaded words that can mean anyth
 - [Example `config.json` with MCP servers](#example-configjson-with-mcp-servers)
 - [An important thing to keep in mind](#an-important-thing-to-keep-in-mind)
 - [How to run it](#how-to-run-it)
+- [Live Demo Recording](#live-demo-recording)
 - [Final takeaway](#final-takeaway)
 
 By the end, we will have a concrete mental model for two things:
@@ -839,6 +838,9 @@ Use a different config file:
 node src/index.js --config ./my-config.json "What tools are available to you?"
 ```
 
+## Live Demo Recording
+[![asciicast](https://asciinema.org/a/983581.svg)](https://asciinema.org/a/983581)
+
 ## Final takeaway
 
 If you strip away all the noise, an agentic loop is not mysterious. It's just a cycle:
@@ -857,6 +859,6 @@ Similarly, you can write your own tools as well... either by using the mcp sdk a
 
 Thanks for reading. And in case things are still not clear, or you want some assistance, Im reachable at:
 
-[nitinbansal85.v2.1@gmail.com](mailto:nitinbansal85.v2.1@gmail.com) & [Github](https://github.com/freakynit)
+[nitinbansal85.v2.1@gmail.com](mailto:nitinbansal85.v2.1@gmail.com)
 
 Thanks again..
